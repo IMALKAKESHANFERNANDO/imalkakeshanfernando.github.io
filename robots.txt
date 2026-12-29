@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imalkakeshanfernando.github.io/sitemap.xml
