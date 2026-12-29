@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Primary SEO Meta Tags (Update IMALKAKESHANFERNANDO after creating your GitHub account) -->
+  <!-- Primary SEO Meta Tags -->
   <title>Imalka Keshan Fernando | Software &amp; Intelligent Systems Undergraduate</title>
   <meta name="description" content="Imalka Keshan Fernando is a Bachelor of Technology undergraduate in Software and Intelligent Systems at the University of Vocational Technology (UOVT), Ratmalana, Sri Lanka. Skilled in HTML, CSS, JavaScript, C++, PHP, and Python." />
   <meta name="author" content="Imalka Keshan Fernando" />
   <meta name="keywords" content="Imalka Keshan Fernando, UOVT, University of Vocational Technology, Ratmalana, Software and Intelligent Systems, Sri Lanka, HTML, CSS, JavaScript, C++, PHP, Python, St. Sebastian's College, St. Peter's College, Portfolio" />
-  <link rel="canonical" href="https://IMALKAKESHANFERNANDO.github.io/" />
+  <link rel="canonical" href="https://imalkakeshanfernando.github.io/" />
 
   <!-- Open Graph / Social Sharing Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Imalka Keshan Fernando | Software &amp; Intelligent Systems" />
   <meta property="og:description" content="Undergraduate at the University of Vocational Technology (UOVT), Ratmalana, skilled in HTML, CSS, JavaScript, C++, PHP, and Python." />
-  <meta property="og:url" content="https://IMALKAKESHANFERNANDO.github.io/" />
-  <meta property="og:image" content="https://IMALKAKESHANFERNANDO.github.io/imalka12.jpg" />
+  <meta property="og:url" content="https://imalkakeshanfernando.github.io/" />
+  <meta property="og:image" content="https://imalkakeshanfernando.github.io/imalka12.jpg" />
 
   <!-- Google Structured Data (JSON-LD Person Schema) -->
   <script type="application/ld+json">
@@ -24,8 +24,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Imalka Keshan Fernando",
-    "url": "https://IMALKAKESHANFERNANDO.github.io/",
-    "image": "https://IMALKAKESHANFERNANDO.github.io/imalka13.jpg",
+    "url": "https://imalkakeshanfernando.github.io/",
+    "image": "https://imalkakeshanfernando.github.io/imalka13.jpg",
     "jobTitle": "Bachelor of Technology Undergraduate in Software and Intelligent Systems",
     "description": "Imalka Keshan Fernando is a Sri Lankan undergraduate pursuing a Bachelor of Technology in Software and Intelligent Systems at the University of Vocational Technology (UOVT), Ratmalana.",
     "knowsAbout": [
@@ -63,8 +63,7 @@
       }
     ],
     "sameAs": [
-      "https://github.com/IMALKAKESHANFERNANDO",
-      "https://www.linkedin.com/in/"
+      "https://github.com/IMALKAKESHANFERNANDO"
     ]
   }
   </script>
@@ -93,6 +92,7 @@
     }
 
     body {
+      position: relative;
       font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--text-main);
       background:
@@ -109,7 +109,7 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      z-index: -1;
+      z-index: 0;
       pointer-events: none;
     }
 
@@ -165,6 +165,11 @@
       color: var(--accent-cyan);
     }
 
+    main, footer {
+      position: relative;
+      z-index: 1;
+    }
+
     main {
       max-width: 1140px;
       margin: 0 auto;
@@ -182,6 +187,7 @@
       font-weight: 800;
       margin-bottom: 46px;
       position: relative;
+      isolation: isolate;
       display: table;
       margin-left: auto;
       margin-right: auto;
@@ -257,28 +263,26 @@
     .fn { color: #a5f3fc; }
     .str { color: #d6e4ff; }
 
+    .intro-header {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
 
- .intro-header {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 18px;
-  margin-bottom: 18px;
- }
-
- .profile-pic {
-   width: 320px;
-   height: 320px;
-   flex-shrink: 0;
-   border-radius:0;
-   margin-right: auto;
-   border-radius:30%;
-   object-fit: cover;
-   object-position: Right top;
-   border: 3px solid var(--accent-cyan);
-   box-shadow: 0 0 24px rgba(92, 225, 230, 0.45);
- }
-
+    .profile-pic {
+      width: 320px;
+      max-width: 100%;
+      height: 320px;
+      flex-shrink: 0;
+      margin-right: auto;
+      border-radius: 30%;
+      object-fit: cover;
+      object-position: right top;
+      border: 3px solid var(--accent-cyan);
+      box-shadow: 0 0 24px rgba(92, 225, 230, 0.45);
+    }
 
     .intro h1 {
       font-size: clamp(1.9rem, 3.6vw, 2.5rem);
@@ -299,25 +303,30 @@
       font-size: 0.98rem;
     }
 
-    .btn-cv {
+    .btn-download-cv {
       display: inline-flex;
       align-items: center;
       gap: 10px;
       margin-top: 8px;
       padding: 12px 26px;
       border-radius: 999px;
-      background: linear-gradient(90deg, #e0f7ff, #d4fcf8);
-      color: #062b38;
+      background: #ffffff;
+      color: #0a1f52;
       font-weight: 700;
       font-size: 0.95rem;
       text-decoration: none;
-      box-shadow: 0 0 22px rgba(92, 225, 230, 0.45);
+      box-shadow: 0 0 22px rgba(92, 225, 230, 0.55);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
     }
 
-    .btn-cv:hover {
+    .btn-download-cv:hover {
       transform: translateY(-2px);
-      box-shadow: 0 0 30px rgba(92, 225, 230, 0.72);
+      box-shadow: 0 0 30px rgba(92, 225, 230, 0.85);
+    }
+
+    .btn-download-cv svg {
+      stroke: #0a1f52;
     }
 
     /* Generic Cards */
@@ -343,21 +352,6 @@
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), 0 0 20px rgba(92, 225, 230, 0.14);
     }
 
-    .skill-card {
-      text-align: center;
-      font-weight: 600;
-      font-size: 1.05rem;
-      color: #ffffff;
-    }
-
-    .skill-card small {
-      display: block;
-      margin-top: 6px;
-      color: var(--text-muted);
-      font-weight: 400;
-      font-size: 0.85rem;
-    }
-
     .project-card h3 {
       margin-bottom: 8px;
       font-size: 1.08rem;
@@ -366,6 +360,98 @@
     .project-card p {
       color: var(--text-muted);
       font-size: 0.92rem;
+    }
+
+    /* ===== Skills 3-Category Layout ===== */
+    .skills-groups {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .skill-group {
+      background: rgba(11, 25, 62, 0.42);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      padding: 22px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .skill-group-title {
+      text-align: center;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      letter-spacing: 0.4px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(160, 196, 255, 0.2);
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 18px;
+      text-align: left;
+    }
+
+    .skill-logo {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(160, 196, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 7px;
+    }
+
+    .skill-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .skill-logo-fallback {
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.3px;
+    }
+
+    .skill-logo-fallback.html { background: #e34f26; }
+    .skill-logo-fallback.css { background: #1572b6; }
+    .skill-logo-fallback.js { background: #f7df1e; color: #111827; }
+    .skill-logo-fallback.php { background: #777bb4; }
+    .skill-logo-fallback.cpp { background: #00599c; }
+    .skill-logo-fallback.python { background: #3776ab; }
+
+    .skill-info h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 2px;
+      line-height: 1.25;
+    }
+
+    .skill-info small {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      line-height: 1.35;
     }
 
     /* ===== Glowing Education Timeline ===== */
@@ -649,6 +735,12 @@
     }
 
     /* Responsive Adjustments */
+    @media (max-width: 900px) {
+      .skills-groups {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 850px) {
       .hero-grid,
       .contact-grid {
@@ -667,6 +759,11 @@
     }
 
     @media (max-width: 600px) {
+      .profile-pic {
+        width: 240px;
+        height: 240px;
+      }
+
       .timeline {
         padding-left: 36px;
       }
@@ -698,126 +795,6 @@
         padding: 22px;
       }
     }
-    /* ===== Skills 3-Category Layout (2 items per section) ===== */
-.skills-groups {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.skill-group {
-  background: rgba(11, 25, 62, 0.42);
-  border: 1px solid var(--glass-border);
-  border-radius: 18px;
-  padding: 22px;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.skill-group-title {
-  text-align: center;
-  font-size: 1.02rem;
-  font-weight: 700;
-  color: var(--accent-cyan);
-  letter-spacing: 0.4px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid rgba(160, 196, 255, 0.2);
-}
-
-.skill-item {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 16px 18px;
-  text-align: left;
-}
-
-.skill-logo {
-  width: 52px;
-  height: 52px;
-  min-width: 52px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(160, 196, 255, 0.28);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: 7px;
-}
-
-.skill-logo img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.skill-logo-fallback {
-  width: 100%;
-  height: 100%;
-  border-radius: 8px;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.78rem;
-  font-weight: 800;
-  color: #ffffff;
-  letter-spacing: 0.3px;
-}
-
-.skill-logo-fallback.html { background: #e34f26; }
-.skill-logo-fallback.css { background: #1572b6; }
-.skill-logo-fallback.js { background: #f7df1e; color: #111827; }
-.skill-logo-fallback.php { background: #777bb4; }
-.skill-logo-fallback.cpp { background: #00599c; }
-.skill-logo-fallback.python { background: #3776ab; }
-
-.skill-info h4 {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #ffffff;
-  margin-bottom: 2px;
-  line-height: 1.25;
-}
-
-.skill-info small {
-  display: block;
-  color: var(--text-muted);
-  font-size: 0.84rem;
-  line-height: 1.35;
-}
-
-@media (max-width: 900px) {
-  .skills-groups {
-    grid-template-columns: 1fr;
-  }
-}
-.btn-download-cv {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 26px;
-  border-radius: 999px;
-  background: #ffffff;
-  color: #0a1f52;
-  font-weight: 700;
-  font-size: 0.95rem;
-  text-decoration: none;
-  box-shadow: 0 0 22px rgba(92, 225, 230, 0.55);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  cursor: pointer;
-}
-
-.btn-download-cv:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 0 30px rgba(92, 225, 230, 0.85);
-}
-
-.btn-download-cv svg {
-  stroke: #0a1f52;
-}
   </style>
 </head>
 <body>
@@ -900,12 +877,9 @@
             and communication skills by pursuing a Diploma in IT at Thurunu
             Shakthi Institute and a Diploma in English at Slega Institute.
           </p>
-            
-           <a href="#" id="downloadCvBtn" class="btn-download-cv">
-               Download CV
-               <!-- Keep your existing SVG icon here -->
-           </a>
-          
+
+          <a href="#" id="downloadCvBtn" class="btn-download-cv">
+            Download CV
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
               <polyline points="7 10 12 15 17 10"></polyline>
@@ -921,25 +895,20 @@
       <h2 class="section-title">My Skills &amp; Tools</h2>
       <div class="skills-groups">
 
-        <!-- Section 1: Frontend Design -->
         <div class="skill-group">
           <h3 class="skill-group-title">Frontend Design</h3>
-
           <div class="glass-card skill-item">
             <div class="skill-logo">
-              <img src="html-logo.png" alt="HTML Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span class="skill-logo-fallback html" style="display:none;">HTML</span>
+              <span class="skill-logo-fallback html">HTML</span>
             </div>
             <div class="skill-info">
               <h4>HTML</h4>
               <small>Web Structure</small>
             </div>
           </div>
-
           <div class="glass-card skill-item">
             <div class="skill-logo">
-              <img src="css-logo.png" alt="CSS Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span class="skill-logo-fallback css" style="display:none;">CSS</span>
+              <span class="skill-logo-fallback css">CSS</span>
             </div>
             <div class="skill-info">
               <h4>CSS</h4>
@@ -948,25 +917,20 @@
           </div>
         </div>
 
-        <!-- Section 2: Web Development -->
         <div class="skill-group">
           <h3 class="skill-group-title">Web Development</h3>
-
           <div class="glass-card skill-item">
             <div class="skill-logo">
-              <img src="js-logo.png" alt="JavaScript Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span class="skill-logo-fallback js" style="display:none;">JS</span>
+              <span class="skill-logo-fallback js">JS</span>
             </div>
             <div class="skill-info">
               <h4>JavaScript</h4>
               <small>Web Interactivity</small>
             </div>
           </div>
-
           <div class="glass-card skill-item">
             <div class="skill-logo">
-              <img src="php-logo.png" alt="PHP Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span class="skill-logo-fallback php" style="display:none;">PHP</span>
+              <span class="skill-logo-fallback php">PHP</span>
             </div>
             <div class="skill-info">
               <h4>PHP</h4>
@@ -975,25 +939,20 @@
           </div>
         </div>
 
-        <!-- Section 3: Core Programming -->
         <div class="skill-group">
           <h3 class="skill-group-title">Core Programming</h3>
-
           <div class="glass-card skill-item">
             <div class="skill-logo">
-              <img src="cpp-logo.png" alt="C++ Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span class="skill-logo-fallback cpp" style="display:none;">C++</span>
+              <span class="skill-logo-fallback cpp">C++</span>
             </div>
             <div class="skill-info">
               <h4>C++</h4>
               <small>Programming &amp; Logic</small>
             </div>
           </div>
-
           <div class="glass-card skill-item">
             <div class="skill-logo">
-              <img src="python-logo.png" alt="Python Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span class="skill-logo-fallback python" style="display:none;">PY</span>
+              <span class="skill-logo-fallback python">PY</span>
             </div>
             <div class="skill-info">
               <h4>Python</h4>
@@ -1014,8 +973,8 @@
           <p>Responsive personal portfolio hosted on GitHub Pages with SEO metadata and structured data.</p>
         </div>
         <div class="glass-card project-card">
-          <h3>Upcoming Project</h3>
-          <p>Replace this placeholder with your university coursework, coding assignment, or GitHub repository link.</p>
+          <h3>Student Management System</h3>
+          <p>A web-based Student Management System developed collaboratively using PHP, MySQL, HTML, CSS, and JavaScript.</p>
         </div>
       </div>
     </section>
@@ -1025,7 +984,6 @@
       <h2 class="section-title glow">Education</h2>
       <div class="timeline">
 
-        <!-- UOVT -->
         <article class="timeline-item">
           <div class="glass-card edu-card">
             <div class="edu-logo">
@@ -1041,7 +999,6 @@
           </div>
         </article>
 
-        <!-- Thurunu Shakthi Institute -->
         <article class="timeline-item">
           <div class="glass-card edu-card">
             <div class="edu-logo">
@@ -1057,7 +1014,6 @@
           </div>
         </article>
 
-        <!-- Slega Institute -->
         <article class="timeline-item">
           <div class="glass-card edu-card">
             <div class="edu-logo">
@@ -1073,7 +1029,6 @@
           </div>
         </article>
 
-        <!-- St. Peter's College -->
         <article class="timeline-item">
           <div class="glass-card edu-card">
             <div class="edu-logo">
@@ -1083,13 +1038,12 @@
             <div class="edu-content">
               <span class="date-badge">2022-2024</span>
               <h3>St. Peter's College</h3>
-              <div class="edu-degree">( G.C.E. A/L,s in technology stream )</div>
-              <p class="edu-desc">Add a short note about your studies, clubs, or achievements here.</p>
+              <div class="edu-degree">(G.C.E. A/L in Technology Stream)</div>
+              <p class="edu-desc">Completed G.C.E. Advanced Level studies in the Technology stream.</p>
             </div>
           </div>
         </article>
 
-        <!-- St. Sebastian's College -->
         <article class="timeline-item">
           <div class="glass-card edu-card">
             <div class="edu-logo">
@@ -1099,8 +1053,8 @@
             <div class="edu-content">
               <span class="date-badge">2011-2022</span>
               <h3>St. Sebastian's College</h3>
-              <div class="edu-degree">(Grade 1 to G.C.E. O/L )</div>
-              <p class="edu-desc">Add a short note about your studies, clubs, or achievements here.</p>
+              <div class="edu-degree">(Grade 1 to G.C.E. O/L)</div>
+              <p class="edu-desc">Completed school education from Grade 1 through G.C.E. Ordinary Level.</p>
             </div>
           </div>
         </article>
@@ -1112,7 +1066,6 @@
     <section id="contact">
       <h2 class="section-title glow">Get In Touch</h2>
       <div class="contact-grid">
-        <!-- Left Info Column -->
         <div class="connect-info">
           <h3>Let's Connect</h3>
           <p>
@@ -1137,7 +1090,8 @@
               </a>
             </li>
             <li>
-              <a href="https://www.linkedin.com/in/Keshan Fernando" target="_blank" rel="noopener noreferrer">
+              <!-- Paste your exact LinkedIn profile URL below (no spaces) -->
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
                 <span class="connect-icon linkedin" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
                 </span>
@@ -1155,12 +1109,11 @@
           </ul>
         </div>
 
-        <!-- Right Message Form Card -->
         <div class="contact-form-card">
           <form id="contactForm">
             <div class="form-group">
               <label for="senderName">Your Name</label>
-              <input type="text" id="senderName" name="name" placeholder="kasun perera" required />
+              <input type="text" id="senderName" name="name" placeholder="Kasun Perera" required />
             </div>
             <div class="form-group">
               <label for="senderEmail">Your Email</label>
@@ -1190,132 +1143,191 @@
 
   <!-- Starfield Animation & Contact Form Mail Handler -->
   <script>
-    const canvas = document.getElementById("starfield");
-    const ctx = canvas.getContext("2d");
-    let stars = [];
+    (function () {
+      const canvas = document.getElementById("starfield");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
 
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-      createStars();
-    }
+      let width = 0;
+      let height = 0;
+      let stars = [];
+      const fallingStars = [];
 
-    function createStars() {
-      const count = Math.min(160, Math.floor((canvas.width * canvas.height) / 9000));
-      stars = Array.from({ length: count }, () => ({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        radius: Math.random() * 1.8 + 0.3,
-        alpha: Math.random(),
-        speedY: Math.random() * 0.2 + 0.05,
-        twinkle: Math.random() * 0.02 + 0.005
-      }));
-    }
-
-    function animateStars() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (const s of stars) {
-        s.y -= s.speedY;
-        if (s.y < 0) {
-          s.y = canvas.height;
-          s.x = Math.random() * canvas.width;
-        }
-        s.alpha += s.twinkle;
-        if (s.alpha > 1 || s.alpha < 0.2) s.twinkle *= -1;
-
-        ctx.beginPath();
-        ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(180, 225, 255, ${s.alpha.toFixed(2)})`;
-        ctx.fill();
+      function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = Math.min(180, Math.max(80, Math.floor((width * height) / 8000)));
+        stars = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          radius: Math.random() * 1.8 + 0.6,
+          alpha: Math.random() * 0.65 + 0.3,
+          speedY: Math.random() * 0.35 + 0.08,
+          twinkle: Math.random() * 0.02 + 0.005,
+          dir: Math.random() > 0.5 ? 1 : -1,
+          cyan: Math.random() < 0.25
+        }));
       }
-      requestAnimationFrame(animateStars);
-    }
 
-    window.addEventListener("resize", resizeCanvas);
-    resizeCanvas();
-    animateStars();
+      function spawnFallingStar() {
+        fallingStars.push({
+          x: Math.random() * width * 1.1 + width * 0.1,
+          y: -20,
+          len: Math.random() * 100 + 60,
+          speed: Math.random() * 6 + 4,
+          alpha: 1
+        });
+      }
+
+      function animateStars() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (const s of stars) {
+          s.y += s.speedY;
+          if (s.y > height) {
+            s.y = -2;
+            s.x = Math.random() * width;
+          }
+          s.alpha += s.twinkle * s.dir;
+          if (s.alpha >= 0.98) {
+            s.alpha = 0.98;
+            s.dir = -1;
+          } else if (s.alpha <= 0.22) {
+            s.alpha = 0.22;
+            s.dir = 1;
+          }
+
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+          ctx.fillStyle = s.cyan
+            ? `rgba(92, 225, 230, ${s.alpha.toFixed(2)})`
+            : `rgba(220, 240, 255, ${s.alpha.toFixed(2)})`;
+          ctx.fill();
+        }
+
+        if (Math.random() < 0.02 && fallingStars.length < 3) {
+          spawnFallingStar();
+        }
+
+        for (let i = fallingStars.length - 1; i >= 0; i--) {
+          const fs = fallingStars[i];
+          const dx = -fs.speed * 0.7;
+          const dy = fs.speed;
+          const mag = Math.hypot(dx, dy);
+          const tailX = fs.x - (dx / mag) * fs.len;
+          const tailY = fs.y - (dy / mag) * fs.len;
+
+          const grad = ctx.createLinearGradient(fs.x, fs.y, tailX, tailY);
+          grad.addColorStop(0, `rgba(255, 255, 255, ${fs.alpha.toFixed(2)})`);
+          grad.addColorStop(1, "rgba(92, 225, 230, 0)");
+
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(fs.x, fs.y);
+          ctx.lineTo(tailX, tailY);
+          ctx.stroke();
+
+          fs.x += dx;
+          fs.y += dy;
+          fs.alpha -= 0.008;
+
+          if (fs.y > height + 100 || fs.x < -100 || fs.alpha <= 0) {
+            fallingStars.splice(i, 1);
+          }
+        }
+
+        requestAnimationFrame(animateStars);
+      }
+
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+      animateStars();
+    })();
 
     // Opens the visitor's email app with form data pre-filled
-    document.getElementById("contactForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const name = document.getElementById("senderName").value.trim();
-      const email = document.getElementById("senderEmail").value.trim();
-      const message = document.getElementById("senderMessage").value.trim();
-      const recipient = "fernandokeshan31@gmail.com";
-      const subject = encodeURIComponent(`Portfolio Message from ${name}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
-    });
-    
+    const contactForm = document.getElementById("contactForm");
+    if (contactForm) {
+      contactForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("senderName").value.trim();
+        const email = document.getElementById("senderEmail").value.trim();
+        const message = document.getElementById("senderMessage").value.trim();
+        const recipient = "fernandokeshan31@gmail.com";
+        const subject = encodeURIComponent(`Portfolio Message from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+        window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      });
+    }
   </script>
 
   <!-- Download webpage as PNG image -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<script>
-  const downloadBtn = document.getElementById("downloadCvBtn");
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script>
+    const downloadBtn = document.getElementById("downloadCvBtn");
 
-  if (downloadBtn) {
-    downloadBtn.addEventListener("click", async function (e) {
-      e.preventDefault();
+    if (downloadBtn) {
+      downloadBtn.addEventListener("click", async function (e) {
+        e.preventDefault();
 
-      if (typeof html2canvas === "undefined") {
-        alert("Please check your internet connection and try again.");
-        return;
-      }
+        if (typeof html2canvas === "undefined") {
+          alert("Please check your internet connection and try again.");
+          return;
+        }
 
-      const originalHTML = downloadBtn.innerHTML;
-      downloadBtn.textContent = "Saving Image...";
-      downloadBtn.style.pointerEvents = "none";
+        const originalHTML = downloadBtn.innerHTML;
+        downloadBtn.textContent = "Saving Image...";
+        downloadBtn.style.pointerEvents = "none";
 
-      const prevScrollY = window.scrollY;
-      window.scrollTo(0, 0);
+        const prevScrollY = window.scrollY;
+        window.scrollTo(0, 0);
 
-      try {
-        await new Promise((resolve) => setTimeout(resolve, 150));
+        try {
+          await new Promise((resolve) => setTimeout(resolve, 150));
 
-        const canvas = await html2canvas(document.body, {
-          scale: 2,
-          useCORS: true,
-          allowTaint: false,
-          backgroundColor: "#040b24",
-          scrollX: 0,
-          scrollY: 0,
-          windowWidth: document.documentElement.scrollWidth,
-          windowHeight: document.documentElement.scrollHeight,
-          onclone: function (clonedDoc) {
-            const clonedBtn = clonedDoc.getElementById("downloadCvBtn");
-            if (clonedBtn) {
-              clonedBtn.innerHTML = originalHTML;
+          const exportCanvas = await html2canvas(document.body, {
+            scale: 2,
+            useCORS: true,
+            allowTaint: false,
+            backgroundColor: "#040b24",
+            scrollX: 0,
+            scrollY: 0,
+            windowWidth: document.documentElement.scrollWidth,
+            windowHeight: document.documentElement.scrollHeight,
+            onclone: function (clonedDoc) {
+              const clonedBtn = clonedDoc.getElementById("downloadCvBtn");
+              if (clonedBtn) {
+                clonedBtn.innerHTML = originalHTML;
+              }
             }
-          }
-        });
+          });
 
-        const blob = await new Promise((resolve) =>
-          canvas.toBlob(resolve, "image/png")
-        );
-        if (!blob) throw new Error("Failed to create the image.");
+          const blob = await new Promise((resolve) =>
+            exportCanvas.toBlob(resolve, "image/png")
+          );
+          if (!blob) throw new Error("Failed to create the image.");
 
-        const url = URL.createObjectURL(blob);
-        const link = document.createElement("a");
-        link.download = "Imalka-Keshan-Portfolio.png";
-        link.href = url;
-        document.body.appendChild(link);
-        link.click();
-        link.remove();
-        setTimeout(() => URL.revokeObjectURL(url), 1000);
-      } catch (err) {
-        console.error(err);
-        alert(
-          "Local images cannot be exported when opened directly (file:///). Please test using VS Code Live Server or after uploading to GitHub Pages."
-        );
-      } finally {
-        window.scrollTo(0, prevScrollY);
-        downloadBtn.innerHTML = originalHTML;
-        downloadBtn.style.pointerEvents = "";
-      }
-    });
-  }
-</script>
-
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          link.download = "Imalka-Keshan-Portfolio.png";
+          link.href = url;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        } catch (err) {
+          console.error(err);
+          alert(
+            "Local images cannot be exported when opened directly (file:///). Please test using VS Code Live Server or after uploading to GitHub Pages."
+          );
+        } finally {
+          window.scrollTo(0, prevScrollY);
+          downloadBtn.innerHTML = originalHTML;
+          downloadBtn.style.pointerEvents = "";
+        }
+      });
+    }
+  </script>
 </body>
 </html>
